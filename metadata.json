@@ -1,0 +1,6 @@
+{
+  "name": "Üniversite Kalite Toplulukları Takip Sistemi",
+  "description": "Türkiye genelindeki üniversite kalite topluluklarının ve kulüplerinin iletişim ile Instagram hesaplarının takibini, arama durumlarını, notlarını yönetebileceğiniz Excel benzeri interaktif bir platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
